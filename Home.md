@@ -40,8 +40,6 @@ Source code:
 
 >https://github.com/Saroekin/editedPosts/blob/master/editedPosts.py
 
-=
-
 ---
 
 #Changelog:
