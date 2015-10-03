@@ -4,7 +4,7 @@ A quick introduction or task(s) explanation that /u/editedPosts is suppose to co
 
 (Definition)
 
->A bot that collects submissions or comments that have been edited throughout reddit.
+>A bot that collects submissions or comments that have been edited throughout Reddit.
 
 ###### **Status: Active**
 
