@@ -8,7 +8,7 @@ A quick introduction or task(s) explanation that /u/editedPosts is suppose to co
 
 ###### **Status: Active**
 
-## What's so great or beneficiary about /u/editedPosts?
+## What's so Great or Beneficiary about /u/editedPosts?
 
 Well, first off; the point or advantage to using /u/editedPosts is for all the users of reddit to gain/acquire access in the ways of viewing . . . well, edited posts!
 
@@ -20,7 +20,7 @@ This whole project or implication could be useful in a numerous of various ways;
 
 * All edited posts may be gathered for data/statistic purposes or reasons.
 
-##How to setup and begin using /u/editedPosts:
+##How to Setup and Begin Using /u/editedPosts:
 
 Here's a quick tutorial on how to setup and configure /u/editedPosts:
 
