@@ -1,4 +1,4 @@
-#Welcome to the wiki page of /u/editedPosts!
+#Welcome to the Wiki Page of /u/editedPosts!
 
 A quick introduction or task(s) explanation that /u/editedPosts is suppose to complete involves:
 
